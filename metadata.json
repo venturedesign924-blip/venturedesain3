@@ -1,0 +1,6 @@
+{
+  "name": "Venture Design",
+  "description": "Website branding dan katalog layanan desain grafis, percetakan, serta merchandise custom oleh Kelompok 2 Kelas XI DKV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
