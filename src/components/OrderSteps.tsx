@@ -1,5 +1,16 @@
 import {useState} from 'react';
 import {Image as ImageIcon} from 'lucide-react';
+import step01Img from '../assets/images/step_01_pilih_produk_1796259670008.jpg';
+import step02Img from '../assets/images/step_02_kirim_konsep_1796259670976.jpg';
+import step03Img from '../assets/images/step_03_proses_produksi_1796259670303.jpg';
+import step04Img from '../assets/images/step_04_selesai_dikirim_1796259669273.jpg';
+import umkm05Img from '../assets/images/umkm_kegiatan_05_1796280415045.jpg';
+import umkm06Img from '../assets/images/umkm_kegiatan_06_1796376219129.jpg';
+import umkm07Img from '../assets/images/umkm_kegiatan_07_1796376219405.jpg';
+import umkm08Img from '../assets/images/umkm_kegiatan_08_1796376654317.jpg';
+import posterKopiImg from '../assets/images/poster_umkm_kopi_1796260031281.jpg';
+import posterBazarImg from '../assets/images/poster_umkm_bazar_1796260031504.jpg';
+import posterKulinerImg from '../assets/images/poster_umkm_kuliner_1796260033254.jpg';
 
 interface OrderStepItem {
   step: string;
@@ -22,7 +33,7 @@ const ORDER_STEPS: OrderStepItem[] = [
     title: '',
     description: '',
     accentText: 'text-[#1D4ED8]',
-    imageUrl: '/src/assets/images/step_01_pilih_produk_1796259670008.jpg',
+    imageUrl: step01Img,
     imageAlt: 'Foto UMKM Venture Design 01',
   },
   {
@@ -30,7 +41,7 @@ const ORDER_STEPS: OrderStepItem[] = [
     title: '',
     description: '',
     accentText: 'text-[#DC2626]',
-    imageUrl: '/src/assets/images/step_02_kirim_konsep_1796259670976.jpg',
+    imageUrl: step02Img,
     imageAlt: 'Foto UMKM Venture Design 02',
   },
   {
@@ -38,7 +49,7 @@ const ORDER_STEPS: OrderStepItem[] = [
     title: '',
     description: '',
     accentText: 'text-[#16A34A]',
-    imageUrl: '/src/assets/images/step_03_proses_produksi_1796259670303.jpg',
+    imageUrl: step03Img,
     imageAlt: 'Foto UMKM Venture Design 03',
   },
   {
@@ -46,7 +57,7 @@ const ORDER_STEPS: OrderStepItem[] = [
     title: '',
     description: '',
     accentText: 'text-[#B45309]',
-    imageUrl: '/src/assets/images/step_04_selesai_dikirim_1796259669273.jpg',
+    imageUrl: step04Img,
     imageAlt: 'Foto UMKM Venture Design 04',
   },
   {
@@ -54,7 +65,7 @@ const ORDER_STEPS: OrderStepItem[] = [
     title: '',
     description: '',
     accentText: 'text-[#1D4ED8]',
-    imageUrl: '/src/assets/images/umkm_kegiatan_05_1796280415045.jpg',
+    imageUrl: umkm05Img,
     imageAlt: 'Foto UMKM Venture Design 05',
   },
   {
@@ -62,7 +73,7 @@ const ORDER_STEPS: OrderStepItem[] = [
     title: '',
     description: '',
     accentText: 'text-[#DC2626]',
-    imageUrl: '/src/assets/images/umkm_kegiatan_06_1796376219129.jpg',
+    imageUrl: umkm06Img,
     imageAlt: 'Foto UMKM Venture Design 06',
   },
   {
@@ -70,7 +81,7 @@ const ORDER_STEPS: OrderStepItem[] = [
     title: '',
     description: '',
     accentText: 'text-[#16A34A]',
-    imageUrl: '/src/assets/images/umkm_kegiatan_07_1796376219405.jpg',
+    imageUrl: umkm07Img,
     imageAlt: 'Foto UMKM Venture Design 07',
   },
   {
@@ -78,7 +89,7 @@ const ORDER_STEPS: OrderStepItem[] = [
     title: '',
     description: '',
     accentText: 'text-[#B45309]',
-    imageUrl: '/src/assets/images/umkm_kegiatan_08_1796376654317.jpg',
+    imageUrl: umkm08Img,
     imageAlt: 'Foto UMKM Venture Design 08',
   },
 ];
@@ -86,17 +97,17 @@ const ORDER_STEPS: OrderStepItem[] = [
 const POSTER_SLOTS: PosterShowcaseItem[] = [
   {
     title: 'Poster Promosi Kopi Nusantara',
-    imageUrl: '/src/assets/images/poster_umkm_kopi_1796260031281.jpg',
+    imageUrl: posterKopiImg,
     imageAlt: 'Poster promosi UMKM Kopi Nusantara karya Venture Design',
   },
   {
     title: 'Poster Bazaar UMKM Kreatif',
-    imageUrl: '/src/assets/images/poster_umkm_bazar_1796260031504.jpg',
+    imageUrl: posterBazarImg,
     imageAlt: 'Poster acara Bazaar UMKM Kreatif dan Eksibisi Desain DKV',
   },
   {
     title: 'Poster Peluncuran Kemasan Kuliner',
-    imageUrl: '/src/assets/images/poster_umkm_kuliner_1796260033254.jpg',
+    imageUrl: posterKulinerImg,
     imageAlt: 'Poster peluncuran kemasan baru produk kuliner UMKM',
   },
 ];

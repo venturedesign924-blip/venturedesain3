@@ -42,7 +42,7 @@ jobs:
           CLEAN_BASE="${BASE_PATH%/}"
           npx vite build --base="${CLEAN_BASE}/"
           if [ -n "$CLEAN_BASE" ]; then
-            find dist -type f \( -name '*.js' -o -name '*.html' \) -exec sed -i -E "s|(['\"])/src/assets/|\1${CLEAN_BASE}/src/assets/|g" {} +
+            find dist -type f \( -name '*.js' -o -name '*.html' \) -exec sed -i -E "s|(['\"\`])/src/assets/|\1${CLEAN_BASE}/src/assets/|g" {} +
           fi
           cp dist/index.html dist/404.html
 

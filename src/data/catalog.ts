@@ -1,3 +1,18 @@
+import heroStudioImg from '../assets/images/hero_venture_studio_1796256734076.jpg';
+import productIdLanyardImg from '../assets/images/product_id_lanyard_1796256732889.jpg';
+import productCustomMugImg from '../assets/images/product_custom_mug_1796256732624.jpg';
+import productCustomTshirtImg from '../assets/images/product_custom_tshirt_1796256732718.jpg';
+import productBusinessCardsImg from '../assets/images/product_business_cards_1796256733256.jpg';
+import productLogoDesignImg from '../assets/images/product_logo_design_1796256732218.jpg';
+import productPosterPrintImg from '../assets/images/product_poster_print_1796257947624.jpg';
+import productStickerPackImg from '../assets/images/product_sticker_pack_1796257947383.jpg';
+import productBannerStandImg from '../assets/images/product_banner_stand_1796257948540.jpg';
+import avatarAliefBianImg from '../assets/images/avatar_alief_bian_1796258533209.jpg';
+import avatarAmandaImg from '../assets/images/avatar_amanda_1796258531772.jpg';
+import avatarDekaImg from '../assets/images/avatar_deka_1796258532794.jpg';
+import avatarDaffiWahyudiImg from '../assets/images/avatar_daffi_wahyudi_1796258533260.jpg';
+import avatarSalwaPutriImg from '../assets/images/avatar_salwa_putri_1796258532653.jpg';
+
 export type ProductCategory = 'Semua' | 'Desain' | 'Cetak' | 'Merchandise & Baju';
 
 export interface ProductItem {
@@ -30,7 +45,7 @@ export const INSTAGRAM_HANDLE = 'venture_design2';
 export const INSTAGRAM_URL = 'https://instagram.com/venture_design2';
 export const STUDIO_ADDRESS = 'SMKN 4 Kaltim PPU';
 
-export const HERO_IMAGE_URL = '/src/assets/images/hero_venture_studio_1796256734076.jpg';
+export const HERO_IMAGE_URL = heroStudioImg;
 
 export const DKV_PALETTE = [
   {name: 'Biru', hex: '#1D4ED8', role: 'Profesional'},
@@ -49,7 +64,7 @@ export const PRODUCTS: ProductItem[] = [
       'Kartu identitas bahan PVC tebal cetak dua sisi dengan hasil warna tajam, tersedia opsi tambahan tali lanyard custom.',
     priceFrom: 25000,
     unitLabel: 'pcs',
-    imageUrl: '/src/assets/images/product_id_lanyard_1796256732889.jpg',
+    imageUrl: productIdLanyardImg,
     imageAlt: 'ID Card bahan PVC custom dengan lanyard berkualitas oleh Venture Design',
   },
   {
@@ -60,7 +75,7 @@ export const PRODUCTS: ProductItem[] = [
       'Mug keramik coating premium cetak sublimasi penuh warna yang awet dan tahan panas, ideal untuk souvenir maupun kado.',
     priceFrom: 40000,
     unitLabel: 'pcs',
-    imageUrl: '/src/assets/images/product_custom_mug_1796256732624.jpg',
+    imageUrl: productCustomMugImg,
     imageAlt: 'Mug keramik custom dengan desain grafis bersih',
   },
   {
@@ -71,7 +86,7 @@ export const PRODUCTS: ProductItem[] = [
       'Kaos bahan katun combed 24s/30s yang sejuk dan nyaman dipakai dengan sablon DTF atau plastisol presisi serta tahan cuci.',
     priceFrom: 110000,
     unitLabel: 'pcs',
-    imageUrl: '/src/assets/images/product_custom_tshirt_1796256732718.jpg',
+    imageUrl: productCustomTshirtImg,
     imageAlt: 'Baju kaos sablon custom katun combed Venture Design',
   },
   {
@@ -82,7 +97,7 @@ export const PRODUCTS: ProductItem[] = [
       'Cetak kartu nama 1 atau 2 sisi menggunakan kertas Art Carton 260g–310g dengan pilihan laminasi doff maupun glossy.',
     priceFrom: 45000,
     unitLabel: 'box (100 lbr)',
-    imageUrl: '/src/assets/images/product_business_cards_1796256733256.jpg',
+    imageUrl: productBusinessCardsImg,
     imageAlt: 'Tumpukan kartu nama cetak tajam Venture Design',
   },
   {
@@ -94,7 +109,7 @@ export const PRODUCTS: ProductItem[] = [
     priceFrom: 250000,
     priceTo: 750000,
     unitLabel: 'paket',
-    imageUrl: '/src/assets/images/product_logo_design_1796256732218.jpg',
+    imageUrl: productLogoDesignImg,
     imageAlt: 'Presentasi desain logo dan panduan identitas visual',
   },
   {
@@ -105,7 +120,7 @@ export const PRODUCTS: ProductItem[] = [
       'Layanan desain sekaligus cetak poster promosi atau acara dengan tata letak komunikatif dalam ukuran A3, A2, hingga A1.',
     priceFrom: 35000,
     unitLabel: 'lembar',
-    imageUrl: '/src/assets/images/product_poster_print_1796257947624.jpg',
+    imageUrl: productPosterPrintImg,
     imageAlt: 'Poster promosi grafis modern ukuran A3 dan A2 Venture Design',
   },
   {
@@ -116,7 +131,7 @@ export const PRODUCTS: ProductItem[] = [
       'Cetak stiker label kemasan produk berbahan vinyl tahan air, chromo, atau transparan lengkap dengan potong kiss-cut dan die-cut.',
     priceFrom: 15000,
     unitLabel: 'lembar A3+',
-    imageUrl: '/src/assets/images/product_sticker_pack_1796257947383.jpg',
+    imageUrl: productStickerPackImg,
     imageAlt: 'Aneka stiker label kemasan custom cutting presisi',
   },
   {
@@ -127,7 +142,7 @@ export const PRODUCTS: ProductItem[] = [
       'Cetak spanduk outdoor flexy maupun X-Banner dan Roll-Up Banner untuk kebutuhan promosi toko, pameran, serta bazar UMKM.',
     priceFrom: 65000,
     unitLabel: 'pcs',
-    imageUrl: '/src/assets/images/product_banner_stand_1796257948540.jpg',
+    imageUrl: productBannerStandImg,
     imageAlt: 'Display X-Banner dan Roll-Up Banner promosi UMKM',
   },
 ];
@@ -140,7 +155,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     initials: 'AB',
     role: 'Koordinator & Desain Identitas',
     focus: 'Perancangan logo, tata letak tipografi, dan arahan visual brand UMKM.',
-    photoUrl: '/src/assets/images/avatar_alief_bian_1796258533209.jpg',
+    photoUrl: avatarAliefBianImg,
     accentHex: '#1D4ED8',
     accentBgClass: 'bg-[#1D4ED8]',
     accentTextClass: 'text-[#1D4ED8]',
@@ -151,7 +166,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     initials: 'AM',
     role: 'Desainer Grafis & Poster',
     focus: 'Eksplorasi ilustrasi kemasan, komposisi warna poster, dan materi promosi.',
-    photoUrl: '/src/assets/images/avatar_amanda_1796258531772.jpg',
+    photoUrl: avatarAmandaImg,
     accentHex: '#DC2626',
     accentBgClass: 'bg-[#DC2626]',
     accentTextClass: 'text-[#DC2626]',
@@ -162,7 +177,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     initials: 'DK',
     role: 'Spesialis Pra-Cetak & Banner',
     focus: 'Persiapan file siap cetak, kalibrasi warna CMYK, dan layout media besar.',
-    photoUrl: '/src/assets/images/avatar_deka_1796258532794.jpg',
+    photoUrl: avatarDekaImg,
     accentHex: '#16A34A',
     accentBgClass: 'bg-[#16A34A]',
     accentTextClass: 'text-[#16A34A]',
@@ -173,7 +188,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     initials: 'MD',
     role: 'Produksi Merchandise & Baju',
     focus: 'Pengolahan mockup kaos custom, mug keramik, dan ID card siap produksi.',
-    photoUrl: '/src/assets/images/avatar_daffi_wahyudi_1796258533260.jpg',
+    photoUrl: avatarDaffiWahyudiImg,
     accentHex: '#EAB308',
     accentBgClass: 'bg-[#EAB308]',
     accentTextClass: 'text-[#B45309]',
@@ -184,7 +199,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     initials: 'SP',
     role: 'Layanan Klien & Kontrol Mutu',
     focus: 'Konsultasi pesanan pelanggan, pengecekan detail akhir, dan pengemasan.',
-    photoUrl: '/src/assets/images/avatar_salwa_putri_1796258532653.jpg',
+    photoUrl: avatarSalwaPutriImg,
     accentHex: '#1D4ED8',
     accentBgClass: 'bg-[#1D4ED8]',
     accentTextClass: 'text-[#1D4ED8]',
