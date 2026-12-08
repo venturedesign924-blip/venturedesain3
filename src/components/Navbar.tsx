@@ -12,7 +12,7 @@ const NAV_LINKS = [
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const waOrderHref = buildWhatsAppUrl(
-    'Halo Venture Design (Kelompok 2 XI DKV), saya ingin memesan layanan/produk.'
+    'Halo Venture Design, saya ingin memesan layanan atau produk.'
   );
 
   return (

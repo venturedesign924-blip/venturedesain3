@@ -43,7 +43,7 @@ export const WHATSAPP_NUMBER = '6282225286376';
 export const WHATSAPP_DISPLAY = '082225286376';
 export const INSTAGRAM_HANDLE = 'venture_design2';
 export const INSTAGRAM_URL = 'https://instagram.com/venture_design2';
-export const STUDIO_ADDRESS = 'SMKN 4 Kaltim PPU';
+export const STUDIO_ADDRESS = 'SMKN 4 PPU';
 
 export const HERO_IMAGE_URL = heroStudioImg;
 

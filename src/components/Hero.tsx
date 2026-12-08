@@ -12,7 +12,7 @@ const STUDIO_METRICS = [
 export default function Hero() {
   const [imageFailed, setImageFailed] = useState(false);
   const waHref = buildWhatsAppUrl(
-    'Halo Venture Design (Kelompok 2 XI DKV), saya ingin memesan layanan atau produk.'
+    'Halo Venture Design, saya ingin memesan layanan atau produk.'
   );
 
   return (

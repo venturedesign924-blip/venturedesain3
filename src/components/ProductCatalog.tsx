@@ -26,7 +26,7 @@ function ProductCard({product}: {product: ProductItem}) {
     ? `${formatRupiah(product.priceFrom)} – ${formatRupiah(product.priceTo)}`
     : formatRupiah(product.priceFrom);
   const orderHref = buildWhatsAppUrl(
-    `Halo Venture Design (Kelompok 2 XI DKV), saya ingin memesan ${product.name} (${priceLabel} / ${product.unitLabel}).`
+    `Halo Venture Design, saya ingin memesan ${product.name} (${priceLabel} / ${product.unitLabel}).`
   );
 
   return (

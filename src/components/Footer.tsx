@@ -10,7 +10,7 @@ import {
 
 export default function Footer() {
   const waHref = buildWhatsAppUrl(
-    'Halo Venture Design (Kelompok 2 XI DKV), saya ingin berkonsultasi mengenai pemesanan.'
+    'Halo Venture Design, saya ingin memesan layanan atau produk.'
   );
 
   return (
